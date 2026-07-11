@@ -1,0 +1,5 @@
+# Claude Code skills fetched from external repos (see .claude/skill-repos.txt).
+# These are developer tooling for Claude, not part of ZebOS, and are
+# re-fetched automatically at session start — never commit them.
+.claude/skills/
+.claude/skills-cache/

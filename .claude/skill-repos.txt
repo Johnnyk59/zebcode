@@ -1,0 +1,8 @@
+# GitHub repos containing Claude Code skills to fetch at session start.
+# One repo URL per line. Lines starting with # are ignored.
+# Skills are fetched into .claude/skills/ (gitignored) for Claude's own
+# use while developing this project — they are never part of ZebOS itself.
+#
+# To add another skill repo, just add its GitHub URL below.
+
+https://github.com/obra/superpowers
