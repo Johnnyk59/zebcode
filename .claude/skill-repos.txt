@@ -6,3 +6,7 @@
 # To add another skill repo, just add its GitHub URL below.
 
 https://github.com/obra/superpowers
+https://github.com/thedotmack/claude-mem
+https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+https://github.com/browser-use/browser-use
+https://github.com/czlonkowski/n8n-mcp
